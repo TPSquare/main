@@ -1,14 +1,6 @@
 {
-  "2026-11-29": {
-    "12:00": {
-      "content": "Hoàn thành tất cả các bài content sự kiện XTN",
-      "tag": "deadline"
-    },
-    "20:00": {
-      "content": "Hướng dẫn sử dụng hệ thống XCHB",
-      "tag": "meet"
-    },
-    "19:00": { "content": "Đăng bài Form đăng ký cho CTV, ứng viên" }
+  "2026-11-30": {
+    "08:00": { "content": "Đăng bài Form đăng ký cho CTV, ứng viên" }
   },
   "2026-12-01": {
     "11:00-13:59": { "content": "Đăng ký học phần kỳ 2" }
@@ -42,6 +34,12 @@
   "2026-12-24": {
     "06:00": {
       "content": "Kỷ niệm tờ tiền đầu tiên từ lập trình 24/12/2022"
+    }
+  },
+  "2026-12-28": {
+    "12:00": {
+      "content": "Hoàn thành các bài content sự kiện XTN",
+      "tag": "deadline"
     }
   },
   "2026-12-29": {
