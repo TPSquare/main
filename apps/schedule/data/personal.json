@@ -1,15 +1,17 @@
 {
   "frequent": {
     "3": {
-      "19:30": {
+      "19:30-21:00": {
         "content": "Học VSTEP Ebest",
-        "place": "95 Hoàng Thị Loan"
+        "place": "95 Hoàng Thị Loan",
+        "tag": "dut"
       }
     },
     "5": {
-      "19:30": {
+      "19:30-21:00": {
         "content": "Học VSTEP Ebest",
-        "place": "95 Hoàng Thị Loan"
+        "place": "95 Hoàng Thị Loan",
+        "tag": "dut"
       }
     }
   },
@@ -24,7 +26,11 @@
       "content": "Xem phim \"Con Mắt Thứ Ba\"",
       "tag": "deadline"
     },
-    "08:00-23:59": { "content": "Đăng ký học phần kỳ 2" }
+    "08:00-23:59": { "content": "Đăng ký học phần kỳ 2" },
+    "12:00": {
+      "content": "Hoàn thành các bài content sự kiện XTN",
+      "tag": "deadline"
+    }
   },
   "2026-12-09": {
     "08:00-14:00": { "content": "Đăng ký học phần kỳ 2, không hủy" },
@@ -45,12 +51,6 @@
   "2026-12-24": {
     "06:00": {
       "content": "Kỷ niệm tờ tiền đầu tiên từ lập trình 24/12/2022"
-    }
-  },
-  "2026-12-28": {
-    "12:00": {
-      "content": "Hoàn thành các bài content sự kiện XTN",
-      "tag": "deadline"
     }
   },
   "2026-12-29": {
