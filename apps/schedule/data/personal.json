@@ -1,4 +1,18 @@
 {
+  "frequent": {
+    "3": {
+      "19:30": {
+        "content": "Học VSTEP Ebest",
+        "place": "95 Hoàng Thị Loan"
+      }
+    },
+    "5": {
+      "19:30": {
+        "content": "Học VSTEP Ebest",
+        "place": "95 Hoàng Thị Loan"
+      }
+    }
+  },
   "2026-12-01": {
     "11:00-13:59": { "content": "Đăng ký học phần kỳ 2" }
   },
