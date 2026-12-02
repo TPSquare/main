@@ -144,14 +144,6 @@
       "tag": "dut"
     }
   },
-  "2026-12-04": {
-    "07:00-10:50": {
-      "content": "Kỹ thuật lập trình",
-      "place": "F107",
-      "lecturer": "Phạm Minh Tuấn",
-      "tag": "dut"
-    }
-  },
   "2026-12-11": {
     "07:00-10:50": {
       "content": "Kỹ thuật lập trình",
@@ -201,6 +193,14 @@
       "content": "Nhập môn ngành",
       "place": "F101",
       "lecturer": "Lê Thị Mỹ Hạnh",
+      "tag": "dut"
+    }
+  },
+  "2026-12-06": {
+    "07:00-11:50": {
+      "content": "Kỹ thuật lập trình",
+      "place": "F107",
+      "lecturer": "Phạm Minh Tuấn",
       "tag": "dut"
     }
   },
