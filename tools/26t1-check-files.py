@@ -1,6 +1,6 @@
 import os
 
-FOLDER = "D:\\Downloads\\26T1 App TNVN"
+FOLDER = "D:\\Downloads\\Đoàn phí 26T1"
 
 NAMES_26T1 = [
     "Nguyễn Mai Gia Bảo",

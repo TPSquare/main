@@ -20,7 +20,11 @@
       "content": "Xem phim \"Con Mắt Thứ Ba\"",
       "tag": "deadline"
     },
-    "08:00-23:59": { "content": "Đăng ký học phần kỳ 2" }
+    "08:00-23:59": { "content": "Đăng ký học phần kỳ 2" },
+    "17:00": {
+      "content": "Họp BCH",
+      "place": "Trà sữa Cloudy"
+    }
   },
   "2026-12-07": {
     "22:00": {
@@ -49,12 +53,14 @@
       "content": "Kỷ niệm tờ tiền đầu tiên từ lập trình 24/12/2022"
     }
   },
-  "2026-12-29": {
-    "19:00": { "content": "Countdown 24h mở Trạm Photobooth" },
+  "2026-12-28": {
     "12:00": {
       "content": "Hoàn thành các bài content sự kiện XTN",
       "tag": "deadline"
     }
+  },
+  "2026-12-29": {
+    "19:00": { "content": "Countdown 24h mở Trạm Photobooth" }
   },
   "2027-01-08": {
     "19:00": { "content": "Giới thiệu & Countdown Đêm nhạc gây quỹ" }
