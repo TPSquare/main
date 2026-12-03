@@ -15,22 +15,12 @@
       }
     }
   },
-  "2026-12-01": {
-    "11:00-13:59": { "content": "Đăng ký học phần kỳ 2" }
-  },
-  "2026-12-02": {
-    "12:00": { "content": "Đăng bài Form đăng ký cho SV trong khoa" }
-  },
   "2026-12-04": {
     "06:00": {
       "content": "Xem phim \"Con Mắt Thứ Ba\"",
       "tag": "deadline"
     },
-    "08:00-23:59": { "content": "Đăng ký học phần kỳ 2" },
-    "12:00": {
-      "content": "Hoàn thành các bài content sự kiện XTN",
-      "tag": "deadline"
-    }
+    "08:00-23:59": { "content": "Đăng ký học phần kỳ 2" }
   },
   "2026-12-07": {
     "22:00": {
@@ -60,7 +50,11 @@
     }
   },
   "2026-12-29": {
-    "19:00": { "content": "Countdown 24h mở Trạm Photobooth" }
+    "19:00": { "content": "Countdown 24h mở Trạm Photobooth" },
+    "12:00": {
+      "content": "Hoàn thành các bài content sự kiện XTN",
+      "tag": "deadline"
+    }
   },
   "2027-01-08": {
     "19:00": { "content": "Giới thiệu & Countdown Đêm nhạc gây quỹ" }
