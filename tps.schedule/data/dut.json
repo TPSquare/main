@@ -137,17 +137,17 @@
     }
   },
   "2026-12-24": {
-    "12:30-15:20": {
+    "12:30-16:20": {
       "content": "Giải tích",
       "place": "H106",
       "lecturer": "Trần Chín",
       "tag": "dut"
     }
   },
-  "2026-12-11": {
-    "07:00-10:50": {
+  "2026-12-13": {
+    "12:30-10:50": {
       "content": "Kỹ thuật lập trình",
-      "place": "F107",
+      "place": "F210",
       "lecturer": "Phạm Minh Tuấn",
       "tag": "dut"
     }

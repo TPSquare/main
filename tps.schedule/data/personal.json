@@ -15,23 +15,7 @@
       }
     }
   },
-  "2026-12-04": {
-    "06:00": {
-      "content": "Xem phim \"Con Mắt Thứ Ba\"",
-      "tag": "deadline"
-    },
-    "08:00-23:59": { "content": "Đăng ký học phần kỳ 2" },
-    "17:00": {
-      "content": "Họp BCH",
-      "place": "Trà sữa Cloudy"
-    }
-  },
-  "2026-12-07": {
-    "22:00": {
-      "content": "Hạn nộp BT chương 4 LMS",
-      "tag": "deadline"
-    }
-  },
+  "2026-12-08": { "14:00-23:59": { "content": "Đăng ký học phần kỳ 2" } },
   "2026-12-09": {
     "08:00-14:00": { "content": "Đăng ký học phần kỳ 2, không hủy" },
     "15:00-23:59": { "content": "Hủy đăng ký học phần kỳ 2, không đăng ký" }
