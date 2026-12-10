@@ -41,7 +41,8 @@
       "content": "Giải tích",
       "place": "F106",
       "lecturer": "Trần Chín",
-      "tag": "dut"
+      "tag": "dut",
+      "note": "Kiểm tra"
     }
   },
   "2026-12-22": {
@@ -133,7 +134,8 @@
       "content": "Giải tích",
       "place": "H106",
       "lecturer": "Trần Chín",
-      "tag": "dut"
+      "tag": "dut",
+      "note": "Kiểm tra"
     }
   },
   "2026-12-24": {
