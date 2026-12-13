@@ -15,27 +15,19 @@
       }
     }
   },
-  "2026-12-10": {
-    "22:00": {
-      "content": "Họp BTT HSV",
-      "tag": "meet"
-    }
-  },
-  "2026-12-12": {
-    "08:00": {
-      "content": "Tham dự chung kết cuộc thi tiếng Anh toàn quốc",
-      "place": "Hội trường A, ĐH Kinh tế",
-      "note": "Áo đoàn"
-    }
-  },
-  "2026-12-14": {
-    "18:00": {
-      "content": "Ngắm sao băng"
-    }
+  "2026-12-16": {
+    "content": "Viết bài FITEC",
+    "tag": "deadline"
   },
   "2026-12-24": {
     "06:00": {
       "content": "Kỷ niệm tờ tiền đầu tiên từ lập trình 24/12/2022"
+    }
+  },
+  "2026-12-26": {
+    "20:00-22:15": {
+      "content": "Chương trình tài chính cho G20",
+      "tag": "meet"
     }
   },
   "2026-12-28": {
