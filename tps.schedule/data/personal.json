@@ -16,8 +16,10 @@
     }
   },
   "2026-12-16": {
-    "content": "Viết bài FITEC",
-    "tag": "deadline"
+    "08:00": {
+      "content": "Viết bài FITEC",
+      "tag": "deadline"
+    }
   },
   "2026-12-24": {
     "06:00": {
