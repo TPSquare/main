@@ -15,12 +15,6 @@
       }
     }
   },
-  "2026-12-16": {
-    "08:00": {
-      "content": "Viết bài FITEC",
-      "tag": "deadline"
-    }
-  },
   "2026-12-17": {
     "08:00": {
       "content": "Hội nghị tuyên truyền, phòng chống tội phạm 2026",
@@ -36,6 +30,9 @@
       "content": "Chuyên đề sức khỏe cho G20",
       "tag": "meet"
     }
+  },
+  "2026-12-22": {
+    "07:00": { "content": "Khám sức khỏe G20" }
   },
   "2026-12-24": {
     "06:00": {
