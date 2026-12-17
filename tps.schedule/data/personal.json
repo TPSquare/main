@@ -15,13 +15,9 @@
       }
     }
   },
-  "2026-12-17": {
-    "08:00": {
-      "content": "Hội nghị tuyên truyền, phòng chống tội phạm 2026",
-      "place": "Hội trường F",
-      "tag": "dut"
-    }
-  },
+  "2026-12-18": {
+    "15:00": { "content": "Check vé Viettel" }
+  }
   "2026-12-19": {
     "12:00": { "content": "Sự kiện Viettel" }
   },
