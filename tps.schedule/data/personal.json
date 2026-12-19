@@ -15,12 +15,6 @@
       }
     }
   },
-  "2026-12-18": {
-    "15:00": { "content": "Check vé Viettel" }
-  },
-  "2026-12-19": {
-    "12:00": { "content": "Sự kiện Viettel" }
-  },
   "2026-12-20": {
     "19:00": {
       "content": "Chuyên đề sức khỏe cho G20",
@@ -51,6 +45,9 @@
       "content": "Thảo luận CNS Online",
       "tag": "dut"
     }
+  },
+  "2026-12-27": {
+    "14:00": { "content": "Ngũ Hành Sơn" }
   },
   "2026-12-28": {
     "12:00": {
