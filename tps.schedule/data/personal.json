@@ -27,7 +27,8 @@
   "2026-12-24": {
     "06:00": {
       "content": "Kỷ niệm tờ tiền đầu tiên từ lập trình 24/12/2022"
-    }
+    },
+    "11:00": { "content": "Deadline HSV" }
   },
   "2026-12-25": {
     "23:00": {
@@ -40,10 +41,6 @@
     "20:00-22:15": {
       "content": "Chương trình tài chính cho G20",
       "tag": "meet"
-    },
-    "13:30": {
-      "content": "Thảo luận CNS Online",
-      "tag": "dut"
     }
   },
   "2026-12-27": {
