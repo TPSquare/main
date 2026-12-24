@@ -15,26 +15,8 @@
       }
     }
   },
-  "2026-12-20": {
-    "19:00": {
-      "content": "Chuyên đề sức khỏe cho G20",
-      "tag": "meet"
-    }
-  },
-  "2026-12-22": {
-    "07:00": { "content": "Khám sức khỏe G20" }
-  },
   "2026-12-24": {
-    "06:00": {
-      "content": "Kỷ niệm tờ tiền đầu tiên từ lập trình 24/12/2022"
-    },
-    "11:00": { "content": "Deadline HSV" }
-  },
-  "2026-12-25": {
-    "23:00": {
-      "content": "Nộp BT Chương 5 & 6",
-      "tag": "deadline"
-    }
+    "21:30": { "content": "Deadline HSV" }
   },
   "2026-12-26": {
     "17:30": { "content": "IT Christmas" },
@@ -53,7 +35,7 @@
     }
   },
   "2026-12-29": {
-    "19:00": { "content": "Countdown 24h mở Trạm Photobooth" }
+    "19:00": { "content": "Đăng bài: Countdown 24h mở Trạm Photobooth" }
   },
   "2026-12-30": {
     "07:00": {
@@ -76,8 +58,10 @@
       "note": "Xuất 3C1"
     }
   },
+  "2027-01-06": {
+    "19:00": { "content": "Đăng bài: Bài đăng quyên góp áo quần, sách truyện, giấy vụn,..." }
+  },
   "2027-01-08": {
-    "19:00": { "content": "Giới thiệu & Countdown Đêm nhạc gây quỹ" },
     "07:00": {
       "content": "Thi CK ĐSTT",
       "place": "F401",
@@ -91,24 +75,19 @@
       "note": "Xuất 3C4"
     }
   },
-  "2027-01-13": {
-    "19:00": { "content": "Bài đăng quyên góp áo quần, sách truyện, giấy vụn,..." }
-  },
-  "2027-01-16": {
-    "08:00": { "content": "Rút bớt học phần nếu có" }
-  },
   "2027-01-17": {
-    "19:00": {
-      "content": "Hoàn thành bài Đăng tải hình ảnh thực tế tại địa phương của Ban Hậu Cần"
-    },
     "07:00": {
       "content": "Thi CK GT",
       "place": "F401",
       "note": "Xuất 2C1"
     }
   },
+  "2027-01-19": {
+    "19:01": { "content": "Đăng bài: Giới thiệu Ban Gây quỹ" },
+    "08:00": { "content": "Hoàn thành các bài content trong lúc đi XTN" }
+  },
   "2027-01-22": {
-    "12:00": { "content": "Countdown 1 Day Left trước ngày xuất quân" }
+    "12:00": { "content": "Đăng bài: Countdown 1 Day Left trước ngày xuất quân" }
   },
   "2027-01-23": {
     "06:00-23:00": {
@@ -120,7 +99,12 @@
       "content": "Xuân Tình Nguyện"
     }
   },
-  "2027-01-25": {
-    "19:00": { "content": "Tổng kết công trình thanh niên & Phần quà" }
+  "2027-01-28": {
+    "content": "Đăng bài: Hành trình thiếu nhi & Đêm văn nghệ"
+  },
+  "2027-12-24": {
+    "06:00": {
+      "content": "Kỷ niệm tờ tiền đầu tiên từ lập trình 24/12/2022"
+    }
   }
 }
