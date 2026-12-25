@@ -15,7 +15,12 @@
       }
     }
   },
-  "2026-12-26": { "17:30": { "content": "IT Christmas" } },
+  "2026-12-26": {
+    "17:30-20:00": {
+      "content": "IT Christmas",
+      "place": "Cherish Coffee & Desserts (Tầng 2) | 238 Kinh Dương Vương"
+    }
+  },
   "2026-12-27": {
     "13:00": { "content": "Ngũ Hành Sơn" },
     "17:30": {
