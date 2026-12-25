@@ -15,12 +15,13 @@
       }
     }
   },
-  "2026-12-24": {
-    "21:30": { "content": "Deadline HSV" }
-  },
   "2026-12-26": { "17:30": { "content": "IT Christmas" } },
   "2026-12-27": {
-    "14:00": { "content": "Ngũ Hành Sơn" },
+    "13:00": { "content": "Ngũ Hành Sơn" },
+    "17:30": {
+      "content": "Sinh hoạt tháng 12 G20",
+      "place": "*Đang vote"
+    },
     "20:00-21:30": {
       "content": "Chương trình tài chính cho G20",
       "tag": "meet"
