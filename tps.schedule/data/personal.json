@@ -15,38 +15,13 @@
       }
     }
   },
-  "2026-12-26": {
-    "17:30-20:00": {
-      "content": "IT Christmas",
-      "place": "Cherish Coffee & Desserts (Tầng 2) | 238 Kinh Dương Vương"
-    }
-  },
-  "2026-12-27": {
-    "13:00": { "content": "Ngũ Hành Sơn" },
-    "17:30": {
-      "content": "Sinh hoạt tháng 12 G20",
-      "place": "Hi4 Coffee | 02 Nguyễn Văn Trỗi"
-    },
-    "20:00-21:30": {
-      "content": "Chương trình tài chính cho G20",
-      "tag": "meet"
-    }
-  },
-  "2026-12-28": {
-    "12:00": {
-      "content": "Hoàn thành các bài content sự kiện XTN",
-      "tag": "deadline"
-    }
-  },
-  "2026-12-29": {
-    "19:00": { "content": "Đăng bài: Countdown 24h mở Trạm Photobooth" }
-  },
   "2026-12-30": {
     "07:00": {
       "content": "Thi CK Nhập môn ngành",
       "place": "C1.102",
       "note": "Xuất 3C1"
-    }
+    },
+    "19:00": { "content": "Đăng bài: Countdown 24h mở Trạm Photobooth" }
   },
   "2027-01-02": {
     "13:00": {
@@ -61,6 +36,10 @@
       "place": "Khu C",
       "tag": "dut",
       "note": "Áo thanh niên, quần tối màu"
+    },
+    "12:00": {
+      "content": "Hoàn thành các bài content sự kiện XTN",
+      "tag": "deadline"
     }
   },
   "2027-01-05": {
