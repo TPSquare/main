@@ -29,12 +29,14 @@
       "tag": "dut",
       "note": "Áo thanh niên, quần tối màu"
     },
+    "08:00": { "content": "Des Poster FITEC", "tag": "deadline" },
+    "20:00": { "content": "Chuyên đề sức khỏe G20", "tag": "meet", "place": "MSTeam" }
+  },
+  "2027-01-04": {
     "12:00": {
       "content": "Hoàn thành các bài content sự kiện XTN",
       "tag": "deadline"
-    },
-    "08:00": { "content": "Des Poster FITEC", "tag": "deadline" },
-    "20:00": { "content": "Chuyên đề sức khỏe G20", "tag": "meet", "place": "MSTeam" }
+    }
   },
   "2027-01-05": {
     "07:00": {
